@@ -1,0 +1,11 @@
+
+Ad Soyad: Yağmur Defne Demirci
+Öğrenci No: 250401049
+Ders: BGT105
+Proje: The Code of Scent
+
+GitHub Repository:
+https://github.com/defnedemirci201-a11y/the-code-of-scent
+
+Canlı Web Sitesi:
+https://defnedemirci201-a11y.github.io/the-code-of-scent/
