@@ -1,0 +1,424 @@
+
+<!DOCTYPE html>
+<html lang="tr">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>The Code of Scent | Yağmur Defne Demirci</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+    <header>
+
+<button class="menu-toggle" id="menuToggle"
+        aria-label="Menüyü aç"
+        aria-expanded="false">
+    ☰
+</button>
+
+        <nav>
+            <a href="#" class="logo">YDD.</a>
+
+            <ul>
+                <li><a href="#anasayfa">Ana Sayfa</a></li>
+                <li><a href="#hakkimda">Hakkımda</a></li>
+                <li><a href="#projeler">Projelerim</a></li>
+                <li><a href="#laboratuvar">Koku Laboratuvarı</a></li>
+                <li><a href="#iletisim">İletişim</a></li>
+            </ul>
+        </nav>
+    </header>
+
+    <main>
+       
+<section id="anasayfa" class="hero">
+
+    <div class="hero-content">
+
+        <span class="subtitle">
+            PERSONAL PORTFOLIO — 2027
+        </span>
+
+        <h1>The Code<br>of Scent.</h1>
+
+        <h2>Yağmur Defne Demirci</h2>
+
+        <p>Kokunun sanatı. Teknolojinin gücü.</p>
+
+        <p class="description">
+            Parfüm dünyasını teknolojiyle buluşturan,
+            siber güvenlik alanında kendini geliştiren
+            bir öğrenciyim.
+        </p>
+
+        <a href="#hakkimda" class="btn">Beni Keşfet</a>
+
+    </div>
+
+    <div class="hero-image">
+
+        <span class="image-number">01 / SCENT</span>
+
+        <img src="images/parfum.jpg" alt="Mavi şişeli parfüm">
+
+        <span class="image-caption">
+            WHERE SCENT MEETS TECHNOLOGY
+        </span>
+
+    </div>
+
+</section>
+
+<section id="yetkinlikler" class="skills">
+
+    <span class="subtitle">03 / MY SKILLS</span>
+
+    <h2>İki Dünya, Bir Vizyon.</h2>
+
+    <div class="skills-grid">
+
+        <article class="skill-card">
+            <span class="skill-number">01</span>
+            <h3>Parfüm Uzmanlığı</h3>
+            <p>Koku aileleri ve parfüm notaları</p>
+            <p>Ürün bilgisi</p>
+            <p>Müşteri ihtiyaçlarını analiz etme</p>
+            <p>Kişiselleştirilmiş koku önerileri</p>
+        </article>
+
+        <article class="skill-card">
+            <span class="skill-number">02</span>
+            <h3>Siber Güvenlik</h3>
+            <p>Linux ve Kali Linux</p>
+            <p>Bilgisayar ağları</p>
+            <p>SQL Injection ve XSS analizi</p>
+            <p>Bilgi güvenliği</p>
+        </article>
+
+        <article class="skill-card">
+            <span class="skill-number">03</span>
+            <h3>Yazılım ve Teknoloji</h3>
+            <p>Python</p>
+            <p>HTML, CSS ve JavaScript</p>
+            <p>Yapay zekâ uygulamaları</p>
+            <p>Web geliştirme</p>
+        </article>
+
+    </div>
+
+</section>
+
+<section id="projeler" class="projects">
+
+    <span class="subtitle">04 / MY PROJECTS</span>
+
+    <h2>Fikirden Gerçeğe.</h2>
+
+    <p class="section-description">
+        Teknoloji ve parfüm dünyasını bir araya
+        getiren çalışmalarım.
+    </p>
+
+    <div class="filters">
+        <button class="filter active" data-filter="all">
+            Tümü
+        </button>
+
+        <button class="filter" data-filter="parfum">
+            Parfüm Teknolojileri
+        </button>
+
+        <button class="filter" data-filter="security">
+            Siber Güvenlik
+        </button>
+    </div>
+
+    <div class="projects-grid">
+
+        <article class="project-card" data-category="parfum">
+
+            <span class="project-number">01</span>
+            <span class="project-category">ARTIFICIAL INTELLIGENCE</span>
+
+            <h3>MAD AI</h3>
+
+            <p>
+                Parfüm önerileri, ürün arama ve ürün
+                bilgilerinin görüntülenmesi için
+                geliştirdiğim uygulama projesi.
+            </p>
+
+            <div class="project-tags">
+                <span>Python</span>
+                <span>Flask</span>
+                <span>AI</span>
+            </div>
+
+        </article>
+
+        <article class="project-card" data-category="security">
+
+            <span class="project-number">02</span>
+            <span class="project-category">CYBER SECURITY</span>
+
+            <h3>SQL Injection & XSS Detector</h3>
+
+            <p>
+                SQL Injection ve XSS saldırılarının
+                belirtilerini tespit eden, risk seviyelerini
+                belirleyen ve JSON raporu oluşturan uygulama.
+            </p>
+
+            <div class="project-tags">
+                <span>Python</span>
+                <span>Regex</span>
+                <span>JSON</span>
+            </div>
+
+        </article>
+
+        <article class="project-card" data-category="security">
+
+            <span class="project-number">03</span>
+            <span class="project-category">NETWORK SECURITY</span>
+
+            <h3>Network Monitor</h3>
+
+            <p>
+                Ağ bağlantılarını, paket kayıplarını,
+                DNS bilgilerini ve sistem kaynaklarını
+                inceleyen ağ izleme uygulaması.
+            </p>
+
+            <div class="project-tags">
+                <span>Python</span>
+                <span>Network</span>
+                <span>Monitoring</span>
+            </div>
+
+        </article>
+
+    </div>
+
+</section>
+
+<section id="laboratuvar" class="lab">
+
+    <span class="subtitle">05 / SCENT LAB</span>
+
+    <h2>Kokunun DNA'sını Keşfet.</h2>
+
+    <p class="lab-description">
+        Her kokunun bir karakteri vardır.
+        Kendi koku profilini oluşturmaya hazır mısın?
+    </p>
+
+    <div class="lab-grid">
+
+        <form id="scentForm" class="lab-form">
+
+            <label for="family">Koku ailesi</label>
+
+            <select id="family" required>
+                <option value="">Seçiniz</option>
+                <option value="floral">Çiçeksi</option>
+                <option value="woody">Odunsu</option>
+                <option value="sweet">Gurme ve tatlı</option>
+                <option value="fresh">Ferah ve narenciyeli</option>
+                <option value="amber">Amber ve baharatlı</option>
+            </select>
+
+            <label for="season">Mevsim</label>
+
+            <select id="season" required>
+                <option value="">Seçiniz</option>
+                <option value="İlkbahar">İlkbahar</option>
+                <option value="Yaz">Yaz</option>
+                <option value="Sonbahar">Sonbahar</option>
+                <option value="Kış">Kış</option>
+            </select>
+
+            <label for="occasion">Kullanım alanı</label>
+
+            <select id="occasion" required>
+                <option value="">Seçiniz</option>
+                <option value="Günlük">Günlük kullanım</option>
+                <option value="Ofis">Okul ve iş</option>
+                <option value="Gece">Gece ve özel davet</option>
+            </select>
+
+            <label for="intensity">Koku yoğunluğu</label>
+
+            <select id="intensity" required>
+                <option value="">Seçiniz</option>
+                <option value="Hafif">Hafif</option>
+                <option value="Dengeli">Dengeli</option>
+                <option value="Yoğun">Yoğun</option>
+            </select>
+
+            <button type="submit" class="lab-button">
+                Koku Profilimi Oluştur
+            </button>
+
+        </form>
+
+        <div class="lab-result" id="scentResult"
+             aria-live="polite">
+
+            <span class="result-label">YOUR SCENT DNA</span>
+
+            <h3 id="resultTitle">Senin İmza Kokun</h3>
+
+            <p id="resultDescription">
+                Tercihlerini seç ve sana uygun
+                koku profilini keşfet.
+            </p>
+
+            <div class="note">
+                <span>ÜST NOTA</span>
+                <p id="topNote">—</p>
+            </div>
+
+            <div class="note">
+                <span>ORTA NOTA</span>
+                <p id="middleNote">—</p>
+            </div>
+
+            <div class="note">
+                <span>DİP NOTA</span>
+                <p id="baseNote">—</p>
+            </div>
+
+        </div>
+
+    </div>
+
+</section>
+
+<section id="kariyer" class="career">
+
+    <span class="subtitle">06 / MY JOURNEY</span>
+
+    <h2>Benim Yolculuğum.</h2>
+
+    <div class="timeline">
+
+        <article class="timeline-item">
+            <span class="year">2025 — Devam ediyor</span>
+
+            <h3>OSTİM Teknik Üniversitesi</h3>
+
+            <h4>Bilişim Güvenliği Teknolojisi</h4>
+
+            <p>
+                Siber güvenlik, bilgisayar ağları,
+                programlama ve web teknolojileri
+                alanlarında eğitim alıyorum.
+            </p>
+        </article>
+
+        <article class="timeline-item">
+            <span class="year">2026</span>
+
+            <h3>MAD Parfüm</h3>
+
+            <h4>Satış Danışmanlığı</h4>
+
+            <p>
+                Parfüm bilgisi, müşteri ilişkileri,
+                ürün analizi ve kişiselleştirilmiş
+                koku önerileri üzerine deneyim kazandım.
+            </p>
+        </article>
+
+        <article class="timeline-item">
+            <span class="year">Kasım 2026</span>
+
+            <h3>MAD Parfüm IT</h3>
+
+            <h4>Bilgi Teknolojileri Stajı</h4>
+
+            <p>
+                Bilgisayar kurulumu, işletim sistemleri,
+                ağ teknolojileri ve teknik destek
+                süreçlerinde deneyim kazanıyorum.
+            </p>
+        </article>
+
+    </div>
+
+</section>
+
+<section id="sertifikalar" class="certificates">
+
+    <span class="subtitle">07 / CERTIFICATES</span>
+
+    <h2>Öğrenmeye Devam.</h2>
+
+    <p>
+        Mesleki gelişimim boyunca tamamladığım
+        eğitimler ve kazandığım sertifikalar.
+    </p>
+
+    <div class="certificate-grid">
+
+        <article class="certificate-card">
+            <span>01 / CERTIFICATE</span>
+
+            <h3>Sertifika Adı</h3>
+
+            <p>Eğitimi veren kurum</p>
+        </article>
+
+    </div>
+
+</section>
+
+<section id="iletisim" class="contact">
+
+    <span class="contact-subtitle">08 / CONTACT</span>
+
+    <h2>Birlikte Bir Şeyler<br>Üretelim.</h2>
+
+    <p>
+        Teknoloji, siber güvenlik ve parfüm dünyasında
+        yeni fikirler ve iş birlikleri için iletişime geç.
+    </p>
+
+    <div class="contact-links">
+
+        <a href="https://www.linkedin.com/"
+           target="_blank" rel="noopener noreferrer">
+            LinkedIn ↗
+        </a>
+
+        <a href="https://github.com/"
+           target="_blank" rel="noopener noreferrer">
+            GitHub ↗
+        </a>
+
+        <a href="https://www.tiktok.com/@yagmurrdefne"
+           target="_blank" rel="noopener noreferrer">
+            TikTok ↗
+        </a>
+
+    </div>
+
+    <div class="copyright">
+        © 2027 Yağmur Defne Demirci — The Code of Scent
+    </div>
+
+</section>
+
+    </main>
+
+<button id="backToTop" class="back-to-top"
+        aria-label="Yukarı çık">
+    ↑
+</button>
+
+    <script src="script.js"></script>
+
+</body>
+</html>
